@@ -1,0 +1,16 @@
+{
+  "name": "complaint-api",
+  "version": "1.0.0",
+  "description": "Complaint/Issue Tracker REST API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["express", "rest-api", "complaints"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
